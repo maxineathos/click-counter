@@ -68,7 +68,7 @@ The app provides dynamic feedback messages depending on the number of clicks, ma
 
 ## 🌐 Live Demo (GitHub Pages)
 You can try the project live here:
-👉 **https://maxineathos.github.io/click_counter/**
+👉 **https://maxineathos.github.io/click-counter/**
 
 ---
 
